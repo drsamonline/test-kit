@@ -1,0 +1,12 @@
+{
+  "name": "test-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test-only dependencies for test-kit's own suite. The kit itself has none: test-kit.js requires nothing.",
+  "scripts": {
+    "test": "node test-node.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}
