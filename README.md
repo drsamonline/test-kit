@@ -62,7 +62,7 @@ var saves = T.failedSave({ root: ".", page: "docs/play/index.html" });
 
 ## Tests
 
-`node test-node.js` — 46 assertions, no install for the runner and the smoke test. Two of them drive a real browser and a real DOM, so this suite needs `jsdom` and a Chromium binary; the workflow installs `jsdom` and the runner's Chrome is found by name.
+`node test-node.js` — 46 passed, no install for the runner and the smoke test. Two of them drive a real browser and a real DOM, so this suite needs `jsdom` and a Chromium binary; the workflow installs `jsdom` and the runner's Chrome is found by name.
 
 ## Licence
 
